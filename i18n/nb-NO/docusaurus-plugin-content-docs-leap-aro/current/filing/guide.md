@@ -46,7 +46,7 @@ Med mer enn én aksjeklasse vises feltet **Aksjeklasse** øverst i de neste trin
 
 ## Trinn 4: Starten av året
 
-{/* ![Starten av året](/img/leap-aro/guide-prefill.png) */}
+![Fjorårets aksjonærer hentet fra Skatteetaten](/img/leap-aro/guide-prefill.png)
 
 Dette trinnet bestemmer hvor aksjeregisteret starter i inntektsåret.
 

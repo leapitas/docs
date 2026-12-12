@@ -46,7 +46,7 @@ With more than one share class, a **Share Class** field at the top of the next s
 
 ## Step 4: The Start of the Year
 
-{/* ![The start of the year](/img/leap-aro/guide-prefill.png) */}
+![Last year's shareholders fetched from Skatteetaten](/img/leap-aro/guide-prefill.png)
 
 This step decides where the share register starts in the income year.
 
