@@ -193,6 +193,24 @@ const FeatureList: FeatureItem[] = [
     ),
     link: '/leap-vehicle-registration/intro',
   },
+  {
+    title: translate({
+      id: 'homepage.features.leap-aro.title',
+      message: 'Enkel Aksjonærregisteroppgave',
+      description: 'Title for Enkel Aksjonærregisteroppgave feature',
+    }),
+    image: 'img/aro-logo-final.png',
+    description: (
+      <>
+        {translate({
+          id: 'homepage.features.leap-aro.description',
+          message: 'Keep the share register in Business Central and file the shareholder register statement (RF-1086) directly to Skatteetaten, guided step by step.',
+          description: 'Description for Enkel Aksjonærregisteroppgave feature',
+        })}
+      </>
+    ),
+    link: '/leap-aro/intro',
+  },
 ];
 
 function Feature({title, image, description, link}: FeatureItem) {
@@ -239,6 +257,7 @@ const FeatureGroups: FeatureGroup[] = [
     }),
     links: [
       '/enkel-ehf/intro',
+      '/leap-aro/intro',
       '/sparebank1-factoring/intro',
       '/leap-sign/intro',
     ],
