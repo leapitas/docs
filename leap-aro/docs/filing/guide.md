@@ -61,7 +61,7 @@ The shareholders at the start of the year are the opening balance. Choose **Get 
 **Get from Skatteetaten** fetches the share classes, the number of shares, the nominal value, the paid-in share capital and premium, and the shareholders with their shares at the start of the year:
 
 - Shareholders who are already in the register are matched; the others are created as new shareholders
-- **Skatteetaten does not send national identity numbers or organization numbers.** Open each new shareholder and fill them in before you submit. The summary lists the ones that are missing
+- **National identity numbers and organization numbers may be missing.** Open the shareholders concerned and fill them in before you submit. The summary lists the ones that are missing
 - New foreign shareholders are created as foreign persons. Change the type of any that are organizations
 - You can fetch again; it replaces this year's opening balance
 - If Skatteetaten has no statement from last year for the company, you are told so, and you enter the shareholders yourself

@@ -22,11 +22,11 @@ En annen Business Central-installasjon har allerede koblet til selskapet. Et sel
 
 ## Hent fra Skatteetaten fylte ikke ut fødselsnumre
 
-Skatteetaten sender ikke fødselsnumre eller organisasjonsnumre med fjorårets aksjonærregisteroppgave. Åpne hver nye aksjonær og fyll dem ut. Oppsummeringen viser aksjonærene som mangler dem.
+Opplysningene fra Skatteetaten kan mangle fødselsnumre og organisasjonsnumre. Åpne aksjonærene det gjelder, og fyll dem ut. Oppsummeringen viser aksjonærene som mangler dem.
 
 ## Skatteetaten har ingen aksjonærregisteroppgave fra i fjor
 
-Hvis selskapet ikke har sendt inn før, eller sendte inn på en annen måte, kan det hende **Hent fra Skatteetaten** ikke finner noe. Legg da inn aksjonærene og aksjekapitalen ved inngangen til året selv.
+**Hent fra Skatteetaten** bruker den siste aksjonærregisteroppgaven Skatteetaten har behandlet for selskapet. Hvis selskapet ikke har levert før, er det ingenting å hente. Legg da inn aksjonærene og aksjekapitalen ved inngangen til året selv.
 
 ## Jeg får ikke sendt inn: knappen mangler
 

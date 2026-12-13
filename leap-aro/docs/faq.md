@@ -22,11 +22,11 @@ Another Business Central installation has already connected the company. A compa
 
 ## Get from Skatteetaten did not fill in national identity numbers
 
-Skatteetaten does not send national identity numbers or organization numbers with last year's statement. Open each new shareholder and fill them in. The summary lists the shareholders that are missing them.
+The information from Skatteetaten may lack national identity numbers and organization numbers. Open the shareholders concerned and fill them in. The summary lists the shareholders that are missing them.
 
 ## Skatteetaten has no statement from last year
 
-If the company has not filed before, or filed in another way, **Get from Skatteetaten** may find nothing. Enter the shareholders and the share capital at the start of the year yourself.
+**Get from Skatteetaten** uses the last statement Skatteetaten has processed for the company. If the company has not filed before, there is nothing to fetch. Enter the shareholders and the share capital at the start of the year yourself.
 
 ## I can't submit: the button is missing
 

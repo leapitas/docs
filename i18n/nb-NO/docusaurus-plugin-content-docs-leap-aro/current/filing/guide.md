@@ -61,7 +61,7 @@ Aksjonærene ved inngangen til året er inngående beholdning. Velg **Hent fra S
 **Hent fra Skatteetaten** henter aksjeklassene, antall aksjer, pålydende, innbetalt aksjekapital og overkurs, og aksjonærene med aksjene deres ved inngangen til året:
 
 - Aksjonærer som allerede finnes i registeret, kobles til; de andre opprettes som nye aksjonærer
-- **Skatteetaten sender ikke fødselsnumre eller organisasjonsnumre.** Åpne hver nye aksjonær og fyll dem ut før du sender inn. Oppsummeringen viser hvilke som mangler
+- **Fødselsnumre og organisasjonsnumre kan mangle.** Åpne aksjonærene det gjelder, og fyll dem ut før du sender inn. Oppsummeringen viser hvilke som mangler
 - Nye utenlandske aksjonærer opprettes som utenlandske personer. Endre typen på dem som er virksomheter
 - Du kan hente på nytt; det erstatter årets inngående beholdning
 - Hvis Skatteetaten ikke har noen aksjonærregisteroppgave fra i fjor for selskapet, får du beskjed om det, og du legger inn aksjonærene selv
