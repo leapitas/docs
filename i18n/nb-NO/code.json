@@ -103,6 +103,14 @@
     "message": "Preregistrer importerte kjøretøy hos Statens vegvesen direkte fra Business Central, med kjøretøymaler og IVI-dokumenter.",
     "description": "Description for Vehicle Registration feature"
   },
+  "homepage.features.leap-aro.title": {
+    "message": "Enkel Aksjonærregisteroppgave",
+    "description": "Title for Enkel Aksjonærregisteroppgave feature"
+  },
+  "homepage.features.leap-aro.description": {
+    "message": "Før aksjeregisteret i Business Central og send aksjonærregisteroppgaven (RF-1086) direkte til Skatteetaten, med en veiviser som tar deg gjennom det trinn for trinn.",
+    "description": "Description for Enkel Aksjonærregisteroppgave feature"
+  },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",
     "description": "The title of the fallback page when the page crashed"

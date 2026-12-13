@@ -43,6 +43,10 @@
     "message": "Enkel EHF",
     "description": "Navbar item with label Enkel EHF"
   },
+  "item.label.Enkel Aksjonærregisteroppgave": {
+    "message": "Enkel Aksjonærregisteroppgave",
+    "description": "Navbar item with label Enkel Aksjonærregisteroppgave"
+  },
   "item.label.Sparebank1 Factoring": {
     "message": "Sparebank1 Factoring",
     "description": "Navbar item with label Sparebank1 Factoring"

@@ -9,6 +9,9 @@ async function createRedirects() {
   const renamedPages = [
     { from: 'leap-sign/visma-sign', to: '/leap-sign/netvisor-sign/' },
     { from: 'nb-NO/leap-sign/visma-sign', to: '/nb-NO/leap-sign/netvisor-sign/' },
+    // Business Central's context-sensitive help opens /{locale}/leap-aro/ (contextSensitiveHelpUrl in the app)
+    { from: 'leap-aro', to: '/leap-aro/intro/' },
+    { from: 'nb-NO/leap-aro', to: '/nb-NO/leap-aro/intro/' },
   ];
   for (const page of renamedPages) {
     const pageRedirectHTML = `<!DOCTYPE html>
@@ -78,7 +81,7 @@ async function createRedirects() {
   }
 
   // Mirror the structure from root build directory to en-US
-  const itemsToMirror = ['docs', 'leap-sign', 'leap-visma-employees', 'leap-visma-payroll', 'leap-visma-expense', 'enkel-ehf', 'legal'];
+  const itemsToMirror = ['docs', 'leap-sign', 'leap-visma-employees', 'leap-visma-payroll', 'leap-visma-expense', 'enkel-ehf', 'leap-aro', 'legal'];
 
   for (const item of itemsToMirror) {
     const srcPath = path.join(buildDir, item);

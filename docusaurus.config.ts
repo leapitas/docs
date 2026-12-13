@@ -160,6 +160,15 @@ const config: Config = {
     [
       '@docusaurus/plugin-content-docs',
       {
+        id: 'leap-aro',
+        path: 'leap-aro/docs',
+        routeBasePath: 'leap-aro',
+        sidebarPath: './sidebars-leap-aro.ts',
+      },
+    ],
+    [
+      '@docusaurus/plugin-content-docs',
+      {
         id: 'legal',
         path: 'legal/docs',
         routeBasePath: 'legal',
@@ -241,6 +250,12 @@ const config: Config = {
             },
             {
               type: 'docSidebar',
+              sidebarId: 'leapAroSidebar',
+              docsPluginId: 'leap-aro',
+              label: 'Enkel Aksjonærregisteroppgave',
+            },
+            {
+              type: 'docSidebar',
               sidebarId: 'sparebank1FactoringSidebar',
               docsPluginId: 'sparebank1-factoring',
               label: 'Sparebank1 Factoring',
@@ -312,6 +327,10 @@ const config: Config = {
             {
               label: 'Enkel EHF',
               to: '/enkel-ehf/intro',
+            },
+            {
+              label: 'Enkel Aksjonærregisteroppgave',
+              to: '/leap-aro/intro',
             },
             {
               label: 'Sparebank1 Factoring',

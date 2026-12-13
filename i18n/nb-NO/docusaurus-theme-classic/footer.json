@@ -35,6 +35,10 @@
     "message": "Enkel EHF",
     "description": "The label of footer link with label=Enkel EHF linking to /enkel-ehf/intro"
   },
+  "link.item.label.Enkel Aksjonærregisteroppgave": {
+    "message": "Enkel Aksjonærregisteroppgave",
+    "description": "The label of footer link with label=Enkel Aksjonærregisteroppgave linking to /leap-aro/intro"
+  },
   "link.item.label.Sparebank1 Factoring": {
     "message": "Sparebank1 Factoring",
     "description": "The label of footer link with label=Sparebank1 Factoring linking to /sparebank1-factoring/intro"

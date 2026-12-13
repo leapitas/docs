@@ -1,0 +1,18 @@
+{
+  "version.label": {
+    "message": "Gjeldende",
+    "description": "The label for version current"
+  },
+  "sidebar.leapAroSidebar.category.Setup": {
+    "message": "Oppsett",
+    "description": "The label for category Setup in sidebar leapAroSidebar"
+  },
+  "sidebar.leapAroSidebar.category.Share Register": {
+    "message": "Aksjeregister",
+    "description": "The label for category Share Register in sidebar leapAroSidebar"
+  },
+  "sidebar.leapAroSidebar.category.Filing the Statement": {
+    "message": "Innsending",
+    "description": "The label for category Filing the Statement in sidebar leapAroSidebar"
+  }
+}
