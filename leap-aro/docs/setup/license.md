@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # License and Ordering
 
-To fetch from and file to Skatteetaten, the company needs a license. You order the license in the app, and Leap IT invoices the company. For the price, see [Price](../intro.md#price).
+To fetch from and file to Skatteetaten, the company needs a license. You order the license in the app, and Leap IT invoices the company. The app shows the price before you order.
 
 ## What the License Covers
 

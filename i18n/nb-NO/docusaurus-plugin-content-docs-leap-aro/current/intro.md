@@ -40,10 +40,6 @@ Alle norske aksjeselskaper (AS og ASA) skal sende inn aksjonærregisteroppgaven 
 - Et norsk aksjeselskap (AS eller ASA) med organisasjonsnummer
 - En person som kan godkjenne tilkoblingen i Altinn på vegne av selskapet, for eksempel daglig leder eller styreleder
 
-## Pris
-
-Prisen er **2 400 kroner ekskl. mva. per selskap per inntektsår**. Du bestiller lisensen i appen, og Leap IT fakturerer selskapet. Se [Lisens og bestilling](setup/license.md).
-
 ## Begrensninger
 
 Appen dekker de vanligste hendelsene: inngående beholdning, stiftelse, nyemisjoner (også ansattaksjer, konvertering av fordring og konsernintern overføring), kjøp og salg, gave, arv, overføringer med skattemessig kontinuitet, og utbytte. Dette støttes **ikke** ennå:

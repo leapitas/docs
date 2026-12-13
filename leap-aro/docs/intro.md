@@ -40,10 +40,6 @@ The next year, the share register already holds the shareholders at the start of
 - A Norwegian limited company (AS or ASA) with an organization number
 - A person who can approve the connection in Altinn on behalf of the company, for example the CEO (daglig leder) or the chair of the board (styreleder)
 
-## Price
-
-The price is **NOK 2 400 excluding VAT per company per income year**. You order the license in the app, and Leap IT invoices the company. See [License and ordering](setup/license.md).
-
 ## Limitations
 
 The app covers the most common events: opening balance, founding, new issues (including employee shares, debt conversion and intra-group), purchase and sale, gifts, inheritance, transfers with tax continuity, and dividends. These are **not** supported yet:

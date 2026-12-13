@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Lisens og bestilling
 
-For å hente fra og levere til Skatteetaten trenger selskapet en lisens. Du bestiller lisensen i appen, og Leap IT fakturerer selskapet. Prisen finner du under [Pris](../intro.md#pris).
+For å hente fra og levere til Skatteetaten trenger selskapet en lisens. Du bestiller lisensen i appen, og Leap IT fakturerer selskapet. Prisen vises i appen før du bestiller.
 
 ## Hva lisensen dekker
 
