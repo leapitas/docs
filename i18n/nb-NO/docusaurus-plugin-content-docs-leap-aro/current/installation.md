@@ -34,12 +34,3 @@ Fødselsnumre er maskert på sidene. Meldingsloggen og de nedlastede filene inne
 ## Hvor du finner det
 
 Søk etter **Aksjonærregisteroppgaver** i Business Central. Her starter du veiviseren med **Ny aksjonærregisteroppgave**. Resten av aksjeregisteret når du fra samme side: **Aksjonærer**, **Aksjetransaksjoner**, **Aksjeklasser**, **Kapitalhendelser** og **Utbyttehendelser** ligger under handlingsgruppen **Aksjeregister**, ved siden av **Oppsett**. **Meldingslogg** ligger under **Relatert**.
-
-## Neste steg
-
-1. Kontroller [oppsettet](setup/setup.md)
-2. [Koble selskapet til Altinn](setup/connect-altinn.md)
-3. [Bestill lisens](setup/license.md)
-4. [Send inn aksjonærregisteroppgaven med veiviseren](filing/guide.md)
-
-Du kan også gjøre steg 1 til 3 i de første trinnene i veiviseren.

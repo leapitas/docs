@@ -34,12 +34,3 @@ National identity numbers are masked on the pages. The message log and the downl
 ## Where to Find It
 
 Search for **Shareholder Register Statements** in Business Central. This is where you start the guide with **New Shareholder Register Statement**. The rest of the share register is reached from the same page: **Shareholders**, **Share Transactions**, **Share Classes**, **Capital Events** and **Dividend Events** are under the **Share Register** action group, next to **Setup**. The **Message Log** is under **Related**.
-
-## Next Steps
-
-1. Check the [setup](setup/setup.md)
-2. [Connect the company to Altinn](setup/connect-altinn.md)
-3. [Order the license](setup/license.md)
-4. [File the statement with the guide](filing/guide.md)
-
-You can also do steps 1 to 3 in the first steps of the guide.
