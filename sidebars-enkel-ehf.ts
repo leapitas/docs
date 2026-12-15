@@ -11,6 +11,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'setup/customer-profiles',
         'setup/related-setup',
+        'setup/denmark-sweden',
         'setup/peppol-profile-update',
         'setup/additional-attachments',
         'setup/multichannel',
