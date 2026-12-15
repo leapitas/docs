@@ -14,6 +14,7 @@ This privacy policy applies to all the services and applications used and delive
 - **ERP system**: All information registered by us is stored in our ERP system, Microsoft Dynamics 365 Business Central
 - **Telemetric data**: Obtained by Microsoft Azure services, Microsoft 365 services or by our own apps/code
 - **Cookies**: Obtained from our website powered by Squarespace. Refer to [http://www.aboutcookies.org](http://www.aboutcookies.org) for more information about cookies
+- **Google Ads cookies**: If you accept it on leapit.no, we use cookies from Google to measure whether our ads lead to visits and to clicks through to Microsoft Marketplace. Information about the visit is then sent to Google. Nothing from Google is loaded before you accept, and you can withdraw your consent at any time from "Informasjonskapsler" at the bottom of the website. See [Google's privacy policy](https://policies.google.com/privacy)
 
 ## How do we store collected data
 
