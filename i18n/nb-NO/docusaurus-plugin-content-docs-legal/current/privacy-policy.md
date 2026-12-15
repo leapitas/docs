@@ -14,6 +14,7 @@ Denne personvernerklæringen gjelder for alle tjenester og applikasjoner som bru
 - **ERP-system**: All informasjon registrert av oss lagres i vårt ERP-system, Microsoft Dynamics 365 Business Central
 - **Telemetridata**: Innhentet gjennom Microsoft Azure-tjenester, Microsoft 365-tjenester eller av våre egne apper/kode
 - **Informasjonskapsler**: Innhentet fra vår nettside drevet av Squarespace. Se [http://www.aboutcookies.org](http://www.aboutcookies.org) for mer informasjon om informasjonskapsler
+- **Informasjonskapsler fra Google Ads**: Hvis du godtar det på leapit.no, bruker vi informasjonskapsler fra Google for å måle om annonsene våre fører til besøk og klikk videre til Microsoft Marketplace. Opplysninger om besøket sendes da til Google. Ingenting fra Google lastes inn før du godtar, og du kan når som helst trekke samtykket tilbake under «Informasjonskapsler» nederst på nettsiden. Se [Googles personvernerklæring](https://policies.google.com/privacy?hl=no)
 
 ## Hvordan lagrer vi innsamlede data
 
