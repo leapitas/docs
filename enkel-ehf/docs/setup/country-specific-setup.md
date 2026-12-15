@@ -1,22 +1,20 @@
 ---
-sidebar_position: 5
+sidebar_position: 8
 ---
 
-# Denmark and Sweden
+# Country-Specific Setup
 
-Enkel EHF can be used by companies in Norway, Denmark and Sweden, and to send documents to customers in these countries. This page describes the setup that is specific to Denmark and Sweden.
+Some countries have their own requirements for electronic documents. This page describes the setup that is needed in addition to the general setup, for companies and customers in these countries.
 
-## Send to Customers in Denmark and Sweden
+For all countries, check **ISO Code** and **VAT Scheme** in **Countries/Regions**. See [Related Setup](related-setup.md) for the values.
 
-1. Search for **Countries/Regions** and check **ISO Code** and **VAT Scheme** for the country. See [Related Setup](related-setup.md) for the values
-2. On the customer card, fill in **Country/Region Code** and **VAT Registration No.**:
-   - **Danish customers**: the CVR number (8 digits)
-   - **Swedish customers**: the organization number (10 digits) or the full VAT number
-3. Run **Peppol Directory Update** for customers that already exist. See [Profile Update Based on Peppol](peppol-profile-update.md)
+## Denmark
 
-Some Danish companies are registered in Peppol with `DK` before the CVR number, and others without. The lookup checks both and stores the result on the customer, so that the document is sent to the right ID.
+### Customers
 
-## Danish Companies
+Fill in **Country/Region Code** and enter the CVR number (8 digits) in **VAT Registration No.** on the customer card.
+
+Some companies are registered in Peppol with `DK` before the CVR number, and others without. The lookup checks both and stores the result on the customer, so that the document is sent to the right ID. Run **Peppol Directory Update** for customers that already exist. See [Profile Update Based on Peppol](peppol-profile-update.md).
 
 ### Company Information
 
@@ -33,11 +31,15 @@ For bank accounts you use on sales documents:
 
 A document cannot be posted if one of these is missing.
 
-KID is only used in the Norwegian version of Business Central.
+## Sweden
 
-## Swedish Companies
+### Customers
 
-### VAT Number
+Fill in **Country/Region Code** and enter the organization number (10 digits) or the full VAT number in **VAT Registration No.** on the customer card.
+
+Run **Peppol Directory Update** for customers that already exist. See [Profile Update Based on Peppol](peppol-profile-update.md).
+
+### Company Information
 
 Enter the full VAT number in **VAT Registration No.** in **Company Information**: `SE`, the organization number (10 digits) and the last 2 digits, normally `01`. Example: `SE777777777701`.
 
@@ -65,4 +67,4 @@ The documents will then state "Godkänd för F-skatt". The setting is off by def
 
 ### Payment Reference
 
-Swedish documents are sent without a payment reference (OCR number).
+Documents are sent without a payment reference (OCR number).

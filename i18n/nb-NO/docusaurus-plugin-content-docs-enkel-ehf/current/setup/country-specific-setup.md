@@ -1,22 +1,20 @@
 ---
-sidebar_position: 5
+sidebar_position: 8
 ---
 
-# Danmark og Sverige
+# Landsspesifikt oppsett
 
-Enkel EHF kan brukes av selskaper i Norge, Danmark og Sverige, og til å sende bilag til kunder i disse landene. Denne siden beskriver oppsettet som er spesielt for Danmark og Sverige.
+Noen land har egne krav til elektroniske dokumenter. Denne siden beskriver oppsettet som trengs i tillegg til det generelle oppsettet, for selskaper og kunder i disse landene.
 
-## Send til kunder i Danmark og Sverige
+For alle land må du sjekke **ISO-kode** og **MVA-skjema** i **Land/områder**. Se [Tilknyttede oppsett](related-setup.md) for verdiene.
 
-1. Søk etter **Land/områder** og sjekk **ISO-kode** og **MVA-skjema** for landet. Se [Tilknyttede oppsett](related-setup.md) for verdiene
-2. Fyll ut **Lands-/områdekode** og **Organisasjonsnr.** på kundekortet:
-   - **Danske kunder**: CVR-nummeret (8 sifre)
-   - **Svenske kunder**: organisasjonsnummeret (10 sifre) eller hele MVA-nummeret
-3. Kjør **Peppol register oppdatering** for kunder som allerede finnes. Se [Oppdatering av profiler basert på Peppol](peppol-profile-update.md)
+## Danmark
 
-Noen danske selskaper er registrert i Peppol med `DK` foran CVR-nummeret, og andre uten. Oppslaget sjekker begge deler og lagrer resultatet på kunden, slik at bilaget sendes til riktig ID.
+### Kunder
 
-## Danske selskaper
+Fyll ut **Lands-/områdekode** og legg inn CVR-nummeret (8 sifre) i **Organisasjonsnr.** på kundekortet.
+
+Noen selskaper er registrert i Peppol med `DK` foran CVR-nummeret, og andre uten. Oppslaget sjekker begge deler og lagrer resultatet på kunden, slik at bilaget sendes til riktig ID. Kjør **Peppol register oppdatering** for kunder som allerede finnes. Se [Oppdatering av profiler basert på Peppol](peppol-profile-update.md).
 
 ### Selskapsopplysninger
 
@@ -33,11 +31,15 @@ For bankkontoer du bruker på salgsbilag:
 
 Bilaget kan ikke bokføres hvis noe av dette mangler.
 
-KID brukes bare i den norske versjonen av Business Central.
+## Sverige
 
-## Svenske selskaper
+### Kunder
 
-### MVA-nummer
+Fyll ut **Lands-/områdekode** og legg inn organisasjonsnummeret (10 sifre) eller hele MVA-nummeret i **Organisasjonsnr.** på kundekortet.
+
+Kjør **Peppol register oppdatering** for kunder som allerede finnes. Se [Oppdatering av profiler basert på Peppol](peppol-profile-update.md).
+
+### Selskapsopplysninger
 
 Legg inn hele MVA-nummeret i **Organisasjonsnr.** i **Selskapsopplysninger**: `SE`, organisasjonsnummeret (10 sifre) og de 2 siste sifrene, som vanligvis er `01`. Eksempel: `SE777777777701`.
 
@@ -65,4 +67,4 @@ Da står det "Godkänd för F-skatt" på bilagene. Innstillingen er av som stand
 
 ### Betalingsreferanse
 
-Svenske bilag sendes uten betalingsreferanse (OCR-nummer).
+Bilag sendes uten betalingsreferanse (OCR-nummer).

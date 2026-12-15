@@ -8,7 +8,7 @@ Enkel EHF is an application for Microsoft Dynamics 365 Business Central, providi
 
 ## Key Features
 
-- **Compliant with PEPPOL 3.0**: Validation of invoice format according to Norwegian, Danish and Swedish requirements, including support for KID number in Norway
+- **Compliant with PEPPOL 3.0**: Validation of invoice format according to national requirements, including support for KID number in Norway
 - **Status and receipts**: Keep track of transmitted messages with real-time updates of status and receipts
 - **Multichannel**: Invoice distribution through various channels
 - **Business Central integration**: Fully integrated with Business Central's standard functionality for e-document management

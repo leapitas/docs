@@ -8,7 +8,7 @@ Enkel EHF er en applikasjon for Microsoft Dynamics 365 Business Central, som gir
 
 ## Nøkkelfunksjoner
 
-- **Tilpasset PEPPOL 3.0**: Validering av fakturaformat i henhold til norske, danske og svenske krav, inkludert støtte for KID-nummer i Norge
+- **Tilpasset PEPPOL 3.0**: Validering av fakturaformat i henhold til nasjonale krav, inkludert støtte for KID-nummer i Norge
 - **Status og kvitteringer**: Hold oversikt over oversendte meldinger med sanntidsoppdateringer av status og kvitteringer
 - **Multikanal**: Fakturadistribusjon i ulike kanaler
 - **Business Central-integrasjon**: Fullt tilpasset Business Central sin standardfunksjonalitet for administrasjon av e-dokumenter

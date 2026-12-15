@@ -22,7 +22,7 @@ Check that your own country and the countries you want to send EHF documents to 
 | Denmark | `DK` | `0184` |
 | Sweden | `SE` | Not used. The organization number is always used for Sweden. |
 
-See [Denmark and Sweden](denmark-sweden.md) for the rest of the setup for Danish and Swedish companies and customers.
+See [Country-Specific Setup](country-specific-setup.md) for other setup that only applies to some countries.
 
 For a full list of possible values see [PEPPOL Participant identifier schemes](https://docs.peppol.eu/edelivery/codelists/old/v8.0/Peppol%20Code%20Lists%20-%20Participant%20identifier%20schemes%20v8.0.html).
 

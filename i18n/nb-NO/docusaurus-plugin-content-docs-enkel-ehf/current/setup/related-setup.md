@@ -22,7 +22,7 @@ Sjekk at ditt eget land og landene du ønsker å sende EHF-bilag til har verdi i
 | Danmark | `DK` | `0184` |
 | Sverige | `SE` | Brukes ikke. For Sverige benyttes alltid organisasjonsnummeret. |
 
-Se [Danmark og Sverige](denmark-sweden.md) for resten av oppsettet for danske og svenske selskaper og kunder.
+Se [Landsspesifikt oppsett](country-specific-setup.md) for annet oppsett som bare gjelder enkelte land.
 
 For en full liste av mulige verdier se [PEPPOL Participant identifier schemes](https://docs.peppol.eu/edelivery/codelists/old/v8.0/Peppol%20Code%20Lists%20-%20Participant%20identifier%20schemes%20v8.0.html).
 
