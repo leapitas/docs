@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Om Enkel EHF
 
-Enkel EHF er en applikasjon for Microsoft Dynamics 365 Business Central, som gir din bedrift en komplett løsning for elektronisk fakturering (EHF) via PEPPOL-nettverket. Med støtte for PEPPOL 3.0 og de nasjonale kravene i Norge, Danmark og Sverige, sørger Enkel EHF for en smidig og automatisert håndtering av e-dokumenter.
+Enkel EHF er en applikasjon for Microsoft Dynamics 365 Business Central, som gir din bedrift en komplett løsning for elektronisk fakturering (EHF) via PEPPOL-nettverket. Med støtte for PEPPOL 3.0 sørger Enkel EHF for en smidig og automatisert håndtering av e-dokumenter.
 
 ## Nøkkelfunksjoner
 

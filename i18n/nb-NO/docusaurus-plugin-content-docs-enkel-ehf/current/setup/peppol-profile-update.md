@@ -27,7 +27,3 @@ Det er også mulig å kjøre oppslaget som en masseoppdatering av kunder:
 1. Søk på "**Peppol register oppdatering**" i søkemenyen og trykk på tilhørende lenke
 2. Legg inn ønskede filter dersom du kun ønsker å oppdatere spesifikke kunder
 3. Hvis du ønsker å kjøre for alle kunder, trykk OK
-
-:::info Danske og svenske kunder
-Kjør masseoppdateringen for danske og svenske kunder som allerede finnes når du begynner å sende EHF til dem. Se [Danmark og Sverige](denmark-sweden.md).
-:::

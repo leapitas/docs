@@ -27,7 +27,3 @@ It is also possible to run the lookup as a bulk update of customers:
 1. Search for "**Peppol Directory Update**" in the search menu and click on the corresponding link
 2. Enter desired filters if you only want to update specific customers
 3. If you want to run for all customers, click OK
-
-:::info Danish and Swedish customers
-Run the bulk update for Danish and Swedish customers that already exist when you start sending EHF to them. See [Denmark and Sweden](denmark-sweden.md).
-:::

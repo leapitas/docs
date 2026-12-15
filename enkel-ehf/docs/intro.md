@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # About Enkel EHF
 
-Enkel EHF is an application for Microsoft Dynamics 365 Business Central, providing your business with a complete solution for electronic invoicing (EHF) via the PEPPOL network. With support for PEPPOL 3.0 and the national requirements in Norway, Denmark and Sweden, Enkel EHF ensures smooth and automated handling of e-documents.
+Enkel EHF is an application for Microsoft Dynamics 365 Business Central, providing your business with a complete solution for electronic invoicing (EHF) via the PEPPOL network. With support for PEPPOL 3.0, Enkel EHF ensures smooth and automated handling of e-documents.
 
 ## Key Features
 
