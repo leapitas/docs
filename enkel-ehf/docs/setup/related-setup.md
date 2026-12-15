@@ -14,7 +14,15 @@ For a full list of possible values see [UNECE Recommendation 20](https://docs.pe
 
 ## Countries/Regions
 
-Check that countries you want to send EHF documents to have a value in the **VAT Scheme** field. For Norway `0192` should be used.
+Check that your own country and the countries you want to send EHF documents to have a value in the **ISO Code** and **VAT Scheme** fields:
+
+| Country | ISO Code | VAT Scheme |
+|---|---|---|
+| Norway | `NO` | `0192` |
+| Denmark | `DK` | `0184` |
+| Sweden | `SE` | Not used. The organization number is always used for Sweden. |
+
+See [Country-Specific Setup](country-specific-setup.md) for other setup that only applies to some countries.
 
 For a full list of possible values see [PEPPOL Participant identifier schemes](https://docs.peppol.eu/edelivery/codelists/old/v8.0/Peppol%20Code%20Lists%20-%20Participant%20identifier%20schemes%20v8.0.html).
 

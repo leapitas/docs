@@ -14,7 +14,15 @@ For en full liste av mulige verdier se [UNECE Recommendation 20](https://docs.pe
 
 ## Land/Områder
 
-Sjekk at land du ønsker å sende EHF-bilag til har verdi i feltet **MVA-skjema**. For Norge skal `0192` benyttes.
+Sjekk at ditt eget land og landene du ønsker å sende EHF-bilag til har verdi i feltene **ISO-kode** og **MVA-skjema**:
+
+| Land | ISO-kode | MVA-skjema |
+|---|---|---|
+| Norge | `NO` | `0192` |
+| Danmark | `DK` | `0184` |
+| Sverige | `SE` | Brukes ikke. For Sverige benyttes alltid organisasjonsnummeret. |
+
+Se [Landsspesifikt oppsett](country-specific-setup.md) for annet oppsett som bare gjelder enkelte land.
 
 For en full liste av mulige verdier se [PEPPOL Participant identifier schemes](https://docs.peppol.eu/edelivery/codelists/old/v8.0/Peppol%20Code%20Lists%20-%20Participant%20identifier%20schemes%20v8.0.html).
 

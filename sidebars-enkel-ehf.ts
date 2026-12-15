@@ -14,6 +14,7 @@ const sidebars: SidebarsConfig = {
         'setup/peppol-profile-update',
         'setup/additional-attachments',
         'setup/multichannel',
+        'setup/country-specific-setup',
         {
           type: 'category',
           label: 'Manual Setup',
